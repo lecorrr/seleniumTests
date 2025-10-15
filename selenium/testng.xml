@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="DemoSuite" verbose="2">
+    <test name="DemoUiTests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.example.testngmy1.MyUITests"/>
+        </classes>
+    </test>
+
+    <test name="AdvancedUITests">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="searchQuery" value="Laptop"/>
+        <parameter name="anotherParameter" value="Value"/>
+        <classes>
+            <class name="com.example.testngmy1.AdvancedUITests"/>
+        </classes>
+    </test>
+</suite>

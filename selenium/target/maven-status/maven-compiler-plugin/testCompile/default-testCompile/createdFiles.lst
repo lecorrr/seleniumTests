@@ -1,0 +1,13 @@
+com/example/testngmy1/MyUITests.class
+com/example/testngmy1/pageobjects/ProductFormPage.class
+com/example/testngmy1/pageobjects/ContactPage.class
+com/example/testngmy1/pageobjects/LoginPage.class
+com/example/testngmy1/BaseTest.class
+com/example/testngmy1/AdvancedUITests.class
+com/example/testngmy1/pageobjects/RegistrationPage.class
+com/example/pages/tests/BaseTest.class
+com/example/testngmy1/pageobjects/ProductsPage.class
+com/example/testngmy1/pageobjects/HomePage.class
+com/example/testngmy1/pageobjects/SettingsPage.class
+DouUaTests.class
+com/example/testngmy1/pageobjects/ProfilePage.class
